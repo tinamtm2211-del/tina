@@ -1,0 +1,92 @@
+- Tool used: chat GPT
+- Original prompt: write me an email for my boss
+- Result: What would you like the email to be about? For example, requesting leave, explaining an issue, asking for a meeting, or giving an update.
+- Improved prompt: Write a professional email to my manager Marek asking about Lumia's move to Magrathea in five weeks .Ask about the exact moving date and time, what employees need to prepare, and what the company will cover
+- Result: Hi Marek,
+
+I hope you're doing well.
+
+I would like to ask for some clarification regarding Lumia's upcoming move to Magrathea, which is scheduled to take place in approximately five weeks.
+
+Could you please share some details about the move, particularly:
+
+What is the exact moving date and time?
+What do employees need to prepare or take care of before the move?
+What expenses, arrangements, or relocation-related costs will the company cover?
+
+I would also appreciate any additional information or instructions that would help employees prepare for the transition smoothly.
+
+Thank you for your time and assistance.
+
+Best regards, [Your Name]
+What made the difference: The main difference was that the improved prompt was clearer and more detailed than the original one. It explained the topic, the purpose of the email, the specific questions to include, and the professional tone required.
+
+As a result, Chat GPT was able to write a complete, relevant, and ready-to-send email without asking additional questions.
+
+Conclusion: The clearer and more specific the prompt, the better and more accurate the result.
+- Tool used: chat GPT
+- Original prompt: dinner idea
+- Result: Creamy garlic chicken pasta
+A delicious, easy dinner with chicken, garlic, cream, Parmesan, and pasta. Ready in about 25 minutes.
+- Improved prompt: suggest a quick and easy dinner for my family of four, including two children in aged 9 and 6.we are moving house in five weeks , so the meal should take no more than 30 minutes to prepare and use simple ingredients
+- Result:I recommend making one-pot chicken and vegetable pasta. It's quick, family-friendly, uses simple ingredients, and requires only about 25 minutes.
+
+- 300g pasta
+- 2 chicken breasts, cut into small pieces
+- 1 cup frozen peas or mixed vegetables
+- 2 tablespoons olive oil
+- 2 cloves garlic (optional)
+- 2 cups chicken broth or water
+- ½ cup cooking cream or milk
+- Salt and a little black pepper
+- Grated cheese (optional)
+
+Instructions
+
+1. Heat olive oil in a large pan and cook the chicken for 5–7 minutes.
+2. Add garlic and vegetables, then stir for 2 minutes.
+3. Add pasta and chicken broth. Cook until the pasta is tender, stirring occasionally.
+4. Add cream or milk and mix well.
+5. Sprinkle with cheese and serve warm.
+
+ Why this meal is a good choice
+
+- Takes less than 30 minutes.
+- Uses affordable, easy-to-find ingredients.
+- Suitable for children aged 9 and 6.
+- Requires only one pot, so there is less washing up.
+- Perfect during the busy weeks before moving house.
+What made the difference:The main difference was that the improved prompt provided more details about the family's needs and situation.
+The original prompt was too general, so Chat GPT suggested a basic dinner idea.
+
+The improved prompt included the number of family members, the children's ages, the upcoming house move, the preparation time, and the need for simple ingredients.
+
+As a result, Chat GPT suggested a more suitable meal with ingredients, cooking instructions, and reasons why it was a good choice.
+
+Conclusion: Adding context and specific requirements helps Chat GPT give more useful and personalized answers.
+Tool used: chat GPT
+- Original prompt: explain pensions
+- Result: Types of pensions:
+  State pension: Provided by the government, subject to eligibility.
+  Workplace pension: Arranged through your employer.
+  Private pension: A pension people arrange and save for themselves.
+
+    Improved Prompt: Explain pensions in a simple and friendly way to my curious 9year old child, who is asking why their grandmother no longer works. Use easy examples that a child can understand
+- Result:A pension is money that people get when they are older and stop working.
+
+Grandma worked for many years and earned money. When she got older, she decided to stop working and enjoy her life.
+
+She still gets money every month to buy food, pay bills, and buy the things she needs.
+
+It's like saving money in a piggy bank for the future!
+
+Now Grandma has more time to relax, travel, and spend time with her family
+What made the difference:The main difference was that the improved prompt provided more context and specified the target audience.
+
+The original prompt was too general, so Chat GPT gave a general explanation of pensions and their types.
+
+The improved prompt explained that the answer was for a curious 9-year-old child, asked for simple and friendly language, and provided a real-life example involving their grandmother.
+
+As a result, Chat GPT gave an easier, more relatable explanation that a child could understand.
+
+Conclusion: Specifying the audience, context, and language level helps ChatGPT provide clearer and more appropriate answers.
