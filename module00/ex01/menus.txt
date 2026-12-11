@@ -44,11 +44,11 @@ Sauces and other items:
 DINNERS FOR THE NEXT 5 DAYS
 
 Day  | Dish                                       | People| Fridge items used                                                   | Preparation time
-Day 1| Chicken and vegetable rice                    | 4| red and green peppers, cherry tomatoes                       | 30 min
-Day 2| Creamy chicken and cheese pasta               | 4| soft cheese, cherry tomatoes                                 | 25 min
-Day 3| Chicken and egg fried rice                    | 5| Eggs, carrots, peppers, chicken                                       | 30 min
-Day 4| Vegetable and cheese Wraps with fresh salad| 4| Eggs, cheese, lettuce, cherry tomatoes, peppers                       | 20 min
-Day 5| Packaged meat and vegetable  Wraps  with cheese and fresh salad| 4| Packaged sliced meat, lettuce, shredded carrots, cherry tomatoes, St Moret cheese, pickles| 25 min
+Day 1| Chicken and vegetable rice                    | 4| red and green peppers, cherry tomatoes                          | 30 min
+Day 2| Creamy chicken and cheese pasta               | 4| soft cheese, cherry tomatoes                                    | 25 min
+Day 3| Chicken and egg fried rice                    | 5| Eggs, carrots, red and green peppers                            | 30 min
+Day 4| Vegetable and cheese Wraps with fresh salad   | 4| Eggs, cheese, lettuce, cherry tomatoes, peppers                 | 20 min
+Day 5| Packaged meat and vegetable  Wraps  with cheese and fresh salad| 4| Packaged sliced meat, lettuce, shredded carrots, cherry tomatoes, St Môret cheese, pickles| 25 min
 Aisle: Meat and poultry
 
 Item                 | Estimated price (JOD)
